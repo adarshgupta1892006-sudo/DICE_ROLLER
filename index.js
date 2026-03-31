@@ -315,6 +315,4 @@ function work(){
     }
     values.textContent = `DICE-->${value.join(",")}`;
     images.innerHTML = image.join(" ");
-        
-    
 }
