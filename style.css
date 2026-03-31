@@ -1,0 +1,31 @@
+#main{
+    text-align:center;
+    background-color:rgb(236, 224, 224);
+}
+
+h1{
+    font-size:70px;
+    color:blue;
+}
+#input{
+    width:100px;
+}
+label{
+    font-size:40px;
+}
+#roll{
+    padding:10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+button:hover{
+    background-color:brown;
+}
+#values{
+    font-size:30px;
+    color:black;
+}
+#images{
+
+}
+
